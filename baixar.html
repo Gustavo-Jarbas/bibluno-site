@@ -7,7 +7,7 @@
     <!-- Endereço curto do código QR da home e de peças impressas: leva à loja com a origem
          da instalação (docs/09, "Links com UTM"). Sem rastreador aqui. -->
     <meta name="robots" content="noindex" />
-    <meta name="theme-color" content="#1A7CF2" />
+    <meta name="theme-color" content="#87CCFD" />
     <meta name="color-scheme" content="light" />
     <meta
       http-equiv="refresh"
@@ -17,19 +17,53 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="stylesheet" href="/css/site.css" />
   </head>
-  <body>
+  <body class="scene-page">
+    <div class="clouds" aria-hidden="true">
+      <img
+        class="cloud cloud-a"
+        src="/img/nuvem-1.webp"
+        alt=""
+        width="420"
+        height="131"
+      /><img
+        class="cloud cloud-b"
+        src="/img/nuvem-3.webp"
+        alt=""
+        width="420"
+        height="143"
+      />
+    </div>
     <main id="conteudo" class="container not-found">
-      <div class="blu-stage" aria-hidden="true">
-        <img src="/img/blu-happy.webp" alt="" width="291" height="360" />
-      </div>
-      <h1 class="t-title">Abrindo a Google Play…</h1>
+      <h1 class="t-display">Abrindo a Google Play…</h1>
       <p class="lead">Se a loja não abrir sozinha, toque no botão.</p>
-      <a
-        class="btn btn-primary"
-        href="https://play.google.com/store/apps/details?id=app.bibluno.mobile&amp;referrer=utm_source%3Dsite%26utm_medium%3Dqr%26utm_campaign%3Dbaixar"
-      >
-        Baixar na Google Play
-      </a>
     </main>
+    <div class="ground">
+      <img
+        class="ground-blu"
+        src="/img/blu-happy.webp"
+        alt=""
+        width="291"
+        height="360"
+      />
+      <svg
+        class="crest"
+        viewBox="0 0 100 24"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path
+          class="earth"
+          d="M0 15C14 4 30 3 46 11S74 21 88 13S98 8 100 8V24H0Z"
+        />
+        <path class="rim" d="M0 15C14 4 30 3 46 11S74 21 88 13S98 8 100 8" />
+      </svg>
+      <div class="container actions">
+        <a
+          class="btn btn-gold"
+          href="https://play.google.com/store/apps/details?id=app.bibluno.mobile&amp;referrer=utm_source%3Dsite%26utm_medium%3Dqr%26utm_campaign%3Dbaixar"
+          >Baixar na Google Play</a
+        >
+      </div>
+    </div>
   </body>
 </html>
