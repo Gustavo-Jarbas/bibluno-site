@@ -922,6 +922,25 @@ strong {
   }
 }
 
+/* Janela baixa: o convite para a lição sobe e não cai em cima da colina. */
+@media (min-width: 960px) and (max-height: 640px) {
+  .hero {
+    padding-top: 84px;
+  }
+
+  .hero .store-row {
+    margin-top: 20px;
+  }
+}
+
+/* Celular deitado: só cabem o título e a loja; a lição está logo abaixo. */
+@media (max-height: 480px) {
+  .hero .note,
+  .hero .text-link {
+    display: none;
+  }
+}
+
 /* Telas muito largas: a pintura é cortada em cima e embaixo, e o horizonte segue baixo. */
 @media (min-aspect-ratio: 2/1) {
   .light img {
@@ -2804,6 +2823,9 @@ strong {
 /* ---------- Páginas de uma mensagem só: 404 e as pontes para o app e a loja ---------- */
 
 .scene-page {
+  /* O Blu espia da colina: encolhe na janela baixa, e o texto termina acima dele. */
+  --blu: clamp(110px, 24vh, 190px);
+
   position: relative;
   display: flex;
   flex-direction: column;
@@ -2826,7 +2848,7 @@ strong {
   display: grid;
   align-content: center;
   justify-items: center;
-  padding-block: 112px 40px;
+  padding-block: 96px calc(var(--blu) + var(--crest) * 0.1 + 20px);
   text-align: center;
 }
 
@@ -2850,7 +2872,7 @@ strong {
   right: auto;
   left: 50%;
   bottom: calc(100% + var(--crest) * 0.1);
-  height: 190px;
+  height: var(--blu);
   translate: -50% 0;
 }
 
